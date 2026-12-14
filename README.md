@@ -348,6 +348,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 
 ### Lifestyle & Entertainment
 - [ai-divination-skills](./plugins/ai-divination-skills)
+- [papergarden](https://github.com/ocluf/papergarden-mcp) - Make a personalized illustrated book in a chat, with the people in it painted from your photos, and order it as a printed hardcover (plugin + skill around the hosted MCP server).
 
 ### Security, Compliance, & Legal
 - [ai-ethics-governance-specialist](./plugins/ai-ethics-governance-specialist)
